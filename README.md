@@ -8,7 +8,7 @@
 
 \- MSSV: 225002042
 
-\- Lớp: CNTTD2015B
+\- Lớp: CNTTD2025B
 
 
 
