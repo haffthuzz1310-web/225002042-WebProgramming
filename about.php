@@ -35,6 +35,7 @@ h2{
 <div class="container">
 
 <h1>GIỚI THIỆU BẢN THÂN</h1>
+<p><strong>Họ và tên:</strong> Mai Hà Thu</p>
 
 <p><strong>MSSV:</strong> 225002042</p>
 
