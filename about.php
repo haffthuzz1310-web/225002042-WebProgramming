@@ -38,7 +38,7 @@ h2{
 
 <p><strong>MSSV:</strong> 225002042</p>
 
-<p><strong>Lớp:</strong> CNTTD2015B</p>
+<p><strong>Lớp:</strong> CNTTD2025B</p>
 
 <h2>Đề tài dự kiến</h2>
 
